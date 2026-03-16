@@ -1,0 +1,390 @@
+m255
+K4
+z2
+!s12c _opt
+Z0 !s99 nomlopt
+!s11f vlog 2025.2 2025.05, May 31 2025
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dD:/Project/RTL_DESIGN/FGPA/wave_generator/simulation/questa
+T_opt
+!i145 1
+!i144 0
+!s110 1772877080
+VAW5SmIEEUQ`V2YDcQmn2m2
+04 17 4 work tb_wave_generator fast 0
+=1-98fa9bf3a27a-69abf517-4c-30c8
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM10U15 
+!s135 nogc
+o-quiet -auto_acc_if_foreign -work work -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work +acc
+tCvgOpt 0 defaultOptions 1107585188
+n@_opt
+OL;O;2025.2;82
+vdds
+2D:/Project/RTL_DESIGN/FGPA/wave_generator/dds.v
+Z2 !s110 1772877077
+!i10b 1
+!s100 _BfA0hi[jjAU630[9c;Ec0
+I;KEbAKU5E>KeN[UZHdT8^3
+R1
+w1772874656
+8D:/Project/RTL_DESIGN/FGPA/wave_generator/dds.v
+FD:/Project/RTL_DESIGN/FGPA/wave_generator/dds.v
+!i122 9
+L0 1 115
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+Z4 OL;L;2025.2;82
+r1
+!s85 0
+31
+Z5 !s108 1772877077.000000
+!s107 D:/Project/RTL_DESIGN/FGPA/wave_generator/dds.v|
+!s90 -reportprogress|300|-work|work|+incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator|D:/Project/RTL_DESIGN/FGPA/wave_generator/dds.v|
+!i113 0
+Z6 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z7 !s92 -work work +incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z8 tCvgOpt 0 defaultOptions 1085333592
+vecg_rom
+2D:/Project/RTL_DESIGN/FGPA/wave_generator/ecg_rom.v
+Z9 !s110 1772877075
+!i10b 1
+!s100 21YOlaFIIWJUHcZLD36=F0
+I5_XZi3Vao9_HIT8eX@CUM3
+R1
+w1772638119
+8D:/Project/RTL_DESIGN/FGPA/wave_generator/ecg_rom.v
+FD:/Project/RTL_DESIGN/FGPA/wave_generator/ecg_rom.v
+!i122 4
+Z10 L0 40 61
+R3
+R4
+r1
+!s85 0
+31
+Z11 !s108 1772877075.000000
+!s107 D:/Project/RTL_DESIGN/FGPA/wave_generator/ecg_rom.v|
+!s90 -reportprogress|300|-work|work|+incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator|D:/Project/RTL_DESIGN/FGPA/wave_generator/ecg_rom.v|
+!i113 0
+R6
+R7
+R8
+vfsm_i2c_controller
+2D:/Project/RTL_DESIGN/FGPA/wave_generator/fsm_i2c_controller.v
+Z12 !s110 1772877078
+!i10b 1
+!s100 j4P<bEXBCNdZdPjmK2]Ji3
+I5:@5mO@QzA@:Gh<kVldeS3
+R1
+w1771694275
+8D:/Project/RTL_DESIGN/FGPA/wave_generator/fsm_i2c_controller.v
+FD:/Project/RTL_DESIGN/FGPA/wave_generator/fsm_i2c_controller.v
+!i122 11
+L0 1 328
+R3
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/Project/RTL_DESIGN/FGPA/wave_generator/fsm_i2c_controller.v|
+!s90 -reportprogress|300|-work|work|+incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator|D:/Project/RTL_DESIGN/FGPA/wave_generator/fsm_i2c_controller.v|
+!i113 0
+R6
+R7
+R8
+vgain_ctrl
+Z13 2D:/Project/RTL_DESIGN/FGPA/wave_generator/noise_mixer.v
+R2
+!i10b 1
+!s100 OOgJTGXz[mT>Y6ZK5O@5V3
+IFWGn^EhNdUNkUDOkU0=963
+R1
+Z14 w1771936715
+Z15 8D:/Project/RTL_DESIGN/FGPA/wave_generator/noise_mixer.v
+Z16 FD:/Project/RTL_DESIGN/FGPA/wave_generator/noise_mixer.v
+!i122 8
+L0 22 19
+R3
+R4
+r1
+!s85 0
+31
+R5
+Z17 !s107 D:/Project/RTL_DESIGN/FGPA/wave_generator/noise_mixer.v|
+Z18 !s90 -reportprogress|300|-work|work|+incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator|D:/Project/RTL_DESIGN/FGPA/wave_generator/noise_mixer.v|
+!i113 0
+R6
+R7
+R8
+vi2s_transmitter
+2D:/Project/RTL_DESIGN/FGPA/wave_generator/i2s_transmitter.v
+R2
+!i10b 1
+!s100 2fDkoJSI2gEQP?L;jcD8_1
+IbJAXljad;n3ldX0?];60d3
+R1
+w1772684489
+8D:/Project/RTL_DESIGN/FGPA/wave_generator/i2s_transmitter.v
+FD:/Project/RTL_DESIGN/FGPA/wave_generator/i2s_transmitter.v
+!i122 10
+L0 1 65
+R3
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/Project/RTL_DESIGN/FGPA/wave_generator/i2s_transmitter.v|
+!s90 -reportprogress|300|-work|work|+incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator|D:/Project/RTL_DESIGN/FGPA/wave_generator/i2s_transmitter.v|
+!i113 0
+R6
+R7
+R8
+vlfsr
+R13
+R2
+!i10b 1
+!s100 BS<gY?ndNCMP_ZPQJnUEg0
+I<7Fihkj>`V`d9FlV<m>IX1
+R1
+R14
+R15
+R16
+!i122 8
+L0 1 20
+R3
+R4
+r1
+!s85 0
+31
+R5
+R17
+R18
+!i113 0
+R6
+R7
+R8
+vnoise_mixer_top
+2D:/Project/RTL_DESIGN/FGPA/wave_generator/noise_mixer_top.v
+Z19 !s110 1772877076
+!i10b 1
+!s100 WClN6WVC`R08<ZGzzMe5b3
+ITf3DlBK[S`=ONAQFIcLaT2
+R1
+w1772069666
+8D:/Project/RTL_DESIGN/FGPA/wave_generator/noise_mixer_top.v
+FD:/Project/RTL_DESIGN/FGPA/wave_generator/noise_mixer_top.v
+!i122 7
+L0 1 30
+R3
+R4
+r1
+!s85 0
+31
+Z20 !s108 1772877076.000000
+!s107 D:/Project/RTL_DESIGN/FGPA/wave_generator/noise_mixer_top.v|
+!s90 -reportprogress|300|-work|work|+incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator|D:/Project/RTL_DESIGN/FGPA/wave_generator/noise_mixer_top.v|
+!i113 0
+R6
+R7
+R8
+vpll_ip
+2D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo
+!s110 1772877074
+!i10b 1
+!s100 WfQ]bD@le9`E`cWS>o4Nd3
+Ij:fckn2A=?KP6>V<6Slgn1
+R1
+w1772516631
+8D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo
+FD:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo
+!i122 0
+L0 32 267
+R3
+R4
+r1
+!s85 0
+31
+!s108 1772877074.000000
+!s107 D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo|
+!s90 -reportprogress|300|D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo|
+!i113 0
+o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R8
+vsat_mixer
+R13
+R2
+!i10b 1
+!s100 Sek`FX0^YcE@cCIZncP7g1
+IH6Xl3T1`RUMKfm`g2eOB;0
+R1
+R14
+R15
+R16
+!i122 8
+L0 42 13
+R3
+R4
+r1
+!s85 0
+31
+R5
+R17
+R18
+!i113 0
+R6
+R7
+R8
+vsawtooth_rom
+2D:/Project/RTL_DESIGN/FGPA/wave_generator/sawtooth_rom.v
+R9
+!i10b 1
+!s100 bK1<;26P>XzR[U>R3j2Ek1
+IRFh1SQVFJeWYVfAPGnBV@2
+R1
+w1772637609
+8D:/Project/RTL_DESIGN/FGPA/wave_generator/sawtooth_rom.v
+FD:/Project/RTL_DESIGN/FGPA/wave_generator/sawtooth_rom.v
+!i122 3
+R10
+R3
+R4
+r1
+!s85 0
+31
+R11
+!s107 D:/Project/RTL_DESIGN/FGPA/wave_generator/sawtooth_rom.v|
+!s90 -reportprogress|300|-work|work|+incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator|D:/Project/RTL_DESIGN/FGPA/wave_generator/sawtooth_rom.v|
+!i113 0
+R6
+R7
+R8
+vsine_rom_ip
+2D:/Project/RTL_DESIGN/FGPA/wave_generator/sine_rom_ip.v
+R19
+!i10b 1
+!s100 ?lJcRCa]iOb62]:oFSMic3
+IzV1d`Ui26VVJHY74g>]dC0
+R1
+w1772637186
+8D:/Project/RTL_DESIGN/FGPA/wave_generator/sine_rom_ip.v
+FD:/Project/RTL_DESIGN/FGPA/wave_generator/sine_rom_ip.v
+!i122 6
+R10
+R3
+R4
+r1
+!s85 0
+31
+R20
+!s107 D:/Project/RTL_DESIGN/FGPA/wave_generator/sine_rom_ip.v|
+!s90 -reportprogress|300|-work|work|+incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator|D:/Project/RTL_DESIGN/FGPA/wave_generator/sine_rom_ip.v|
+!i113 0
+R6
+R7
+R8
+vsquare_rom
+2D:/Project/RTL_DESIGN/FGPA/wave_generator/square_rom.v
+R9
+!i10b 1
+!s100 2@l7ODU5[YJbbfQ[gJCU[0
+IC]IM>FG_J@7bLIBE>@<EA3
+R1
+w1772637572
+8D:/Project/RTL_DESIGN/FGPA/wave_generator/square_rom.v
+FD:/Project/RTL_DESIGN/FGPA/wave_generator/square_rom.v
+!i122 2
+R10
+R3
+R4
+r1
+!s85 0
+31
+R11
+!s107 D:/Project/RTL_DESIGN/FGPA/wave_generator/square_rom.v|
+!s90 -reportprogress|300|-work|work|+incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator|D:/Project/RTL_DESIGN/FGPA/wave_generator/square_rom.v|
+!i113 0
+R6
+R7
+R8
+vtb_wave_generator
+2D:/Project/RTL_DESIGN/FGPA/wave_generator/tb_ wave_generator.sv
+DXx6 sv_std 3 std 0 22 @5XbY]_OacJl=`ToSm<M^0
+R12
+!i10b 1
+!s100 X7mC0VTblek9Ozkbfc1f40
+Ib14kUzLfR]_K8bLOifAzh3
+S1
+R1
+w1772877041
+8D:/Project/RTL_DESIGN/FGPA/wave_generator/tb_ wave_generator.sv
+FD:/Project/RTL_DESIGN/FGPA/wave_generator/tb_ wave_generator.sv
+!i122 12
+L0 3 95
+R3
+R4
+r1
+!s85 0
+31
+!s108 1772877078.000000
+!s107 D:/Project/RTL_DESIGN/FGPA/wave_generator/tb_ wave_generator.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator|D:/Project/RTL_DESIGN/FGPA/wave_generator/tb_ wave_generator.sv|
+!i113 0
+o-sv -work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+!s92 -sv -work work +incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R8
+vtriangle
+2D:/Project/RTL_DESIGN/FGPA/wave_generator/triangle.v
+R9
+!i10b 1
+!s100 Mgg0HN9PNGoY;WcHdW2Bd3
+IIa4;^U@@T?@VFQ[]21k6i0
+R1
+w1772637630
+8D:/Project/RTL_DESIGN/FGPA/wave_generator/triangle.v
+FD:/Project/RTL_DESIGN/FGPA/wave_generator/triangle.v
+!i122 1
+R10
+R3
+R4
+r1
+!s85 0
+31
+R11
+!s107 D:/Project/RTL_DESIGN/FGPA/wave_generator/triangle.v|
+!s90 -reportprogress|300|-work|work|+incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator|D:/Project/RTL_DESIGN/FGPA/wave_generator/triangle.v|
+!i113 0
+R6
+R7
+R8
+vwave_generator
+2D:/Project/RTL_DESIGN/FGPA/wave_generator/wave_generator.v
+R19
+!i10b 1
+!s100 b;MTXZNP=U`]]e<?M::OJ0
+IZND6]Alb?HM>Th;C;mX7g3
+R1
+w1772527485
+8D:/Project/RTL_DESIGN/FGPA/wave_generator/wave_generator.v
+FD:/Project/RTL_DESIGN/FGPA/wave_generator/wave_generator.v
+!i122 5
+L0 1 64
+R3
+R4
+r1
+!s85 0
+31
+R20
+!s107 D:/Project/RTL_DESIGN/FGPA/wave_generator/wave_generator.v|
+!s90 -reportprogress|300|-work|work|+incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator|D:/Project/RTL_DESIGN/FGPA/wave_generator/wave_generator.v|
+!i113 0
+R6
+R7
+R8

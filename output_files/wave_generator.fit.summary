@@ -1,0 +1,20 @@
+Fitter Status : Successful - Sun Mar  8 14:54:12 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : wave_generator
+Top-level Entity Name : wave_generator
+Family : Cyclone V
+Device : 5CSXFC6D6F31C6
+Timing Models : Final
+Logic utilization (in ALMs) : 175 / 41,910 ( < 1 % )
+Total registers : 166
+Total pins : 54 / 499 ( 11 % )
+Total virtual pins : 0
+Total block memory bits : 491,520 / 5,662,720 ( 9 % )
+Total RAM Blocks : 60 / 553 ( 11 % )
+Total DSP Blocks : 0 / 112 ( 0 % )
+Total HSSI RX PCSs : 0 / 9 ( 0 % )
+Total HSSI PMA RX Deserializers : 0 / 9 ( 0 % )
+Total HSSI TX PCSs : 0 / 9 ( 0 % )
+Total HSSI PMA TX Serializers : 0 / 9 ( 0 % )
+Total PLLs : 1 / 15 ( 7 % )
+Total DLLs : 0 / 4 ( 0 % )

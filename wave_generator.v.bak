@@ -1,0 +1,28 @@
+module wave_generator(
+  input wire clk,
+  input wire rst_n,
+  input wire enable_i2c,
+  input wire [23:0] digital_value,
+  output wire o_scl,
+  inout wire o_sda,
+  output wire daclrc,
+  output wire dacdat
+);
+
+  fsm_i2c_controller i2c_inst (
+    .enable(enable_i2c),
+    .rst_n(rst_n),
+    .clk(clk),
+    .o_scl(o_scl),
+    .o_sda(o_sda)
+  );
+
+  i2s_transmitter i2s_inst (
+    .bclk(bclk),
+    .rst_n(rst_n),
+    .digital_value(digital_value),
+    .daclrc(daclrc),
+    .dacdat(dacdat)
+  );
+
+endmodule

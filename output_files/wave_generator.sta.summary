@@ -1,0 +1,325 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1100mV 85C Model Setup 'dds:dds_dut|negedge_daclrc'
+Slack : -8.183
+TNS   : -5441.231
+
+Type  : Slow 1100mV 85C Model Setup 'u_pll_inst|pll_ip_inst|altera_pll_i|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : -7.033
+TNS   : -379.614
+
+Type  : Slow 1100mV 85C Model Setup 'clk'
+Slack : -3.922
+TNS   : -32.348
+
+Type  : Slow 1100mV 85C Model Setup 'fsm_i2c_controller:i2c_inst|div_clock'
+Slack : -2.862
+TNS   : -90.366
+
+Type  : Slow 1100mV 85C Model Setup 'fsm_i2c_controller:i2c_inst|state.START'
+Slack : -2.751
+TNS   : -59.219
+
+Type  : Slow 1100mV 85C Model Setup 'fsm_i2c_controller:i2c_inst|cnt_1[0]'
+Slack : -1.420
+TNS   : -1.420
+
+Type  : Slow 1100mV 85C Model Hold 'u_pll_inst|pll_ip_inst|altera_pll_i|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : -0.818
+TNS   : -26.761
+
+Type  : Slow 1100mV 85C Model Hold 'clk'
+Slack : 0.300
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'fsm_i2c_controller:i2c_inst|cnt_1[0]'
+Slack : 0.337
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'fsm_i2c_controller:i2c_inst|div_clock'
+Slack : 0.343
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'fsm_i2c_controller:i2c_inst|state.START'
+Slack : 0.366
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'dds:dds_dut|negedge_daclrc'
+Slack : 4.418
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'dds:dds_dut|negedge_daclrc'
+Slack : -2.174
+TNS   : -2655.202
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'fsm_i2c_controller:i2c_inst|div_clock'
+Slack : -0.394
+TNS   : -21.191
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'fsm_i2c_controller:i2c_inst|state.START'
+Slack : -0.394
+TNS   : -16.301
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'fsm_i2c_controller:i2c_inst|cnt_1[0]'
+Slack : -0.394
+TNS   : -0.563
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'fsm_i2c_controller:i2c_inst|o_scl'
+Slack : -0.394
+TNS   : -0.526
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'u_pll_inst|pll_ip_inst|altera_pll_i|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 1.233
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'clk'
+Slack : 8.796
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'u_pll_inst|pll_ip_inst|altera_pll_i|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 161.912
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Setup 'dds:dds_dut|negedge_daclrc'
+Slack : -8.098
+TNS   : -5412.614
+
+Type  : Slow 1100mV 0C Model Setup 'u_pll_inst|pll_ip_inst|altera_pll_i|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : -6.662
+TNS   : -359.827
+
+Type  : Slow 1100mV 0C Model Setup 'clk'
+Slack : -3.754
+TNS   : -28.898
+
+Type  : Slow 1100mV 0C Model Setup 'fsm_i2c_controller:i2c_inst|div_clock'
+Slack : -2.785
+TNS   : -86.803
+
+Type  : Slow 1100mV 0C Model Setup 'fsm_i2c_controller:i2c_inst|state.START'
+Slack : -2.655
+TNS   : -56.776
+
+Type  : Slow 1100mV 0C Model Setup 'fsm_i2c_controller:i2c_inst|cnt_1[0]'
+Slack : -1.409
+TNS   : -1.409
+
+Type  : Slow 1100mV 0C Model Hold 'u_pll_inst|pll_ip_inst|altera_pll_i|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : -0.870
+TNS   : -27.704
+
+Type  : Slow 1100mV 0C Model Hold 'clk'
+Slack : -0.017
+TNS   : -0.017
+
+Type  : Slow 1100mV 0C Model Hold 'fsm_i2c_controller:i2c_inst|div_clock'
+Slack : 0.294
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'fsm_i2c_controller:i2c_inst|cnt_1[0]'
+Slack : 0.334
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'fsm_i2c_controller:i2c_inst|state.START'
+Slack : 0.398
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'dds:dds_dut|negedge_daclrc'
+Slack : 4.513
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'dds:dds_dut|negedge_daclrc'
+Slack : -2.174
+TNS   : -2645.012
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'fsm_i2c_controller:i2c_inst|div_clock'
+Slack : -0.394
+TNS   : -20.992
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'fsm_i2c_controller:i2c_inst|state.START'
+Slack : -0.394
+TNS   : -15.998
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'fsm_i2c_controller:i2c_inst|cnt_1[0]'
+Slack : -0.394
+TNS   : -0.577
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'fsm_i2c_controller:i2c_inst|o_scl'
+Slack : -0.394
+TNS   : -0.518
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'u_pll_inst|pll_ip_inst|altera_pll_i|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 1.233
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'clk'
+Slack : 8.746
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'u_pll_inst|pll_ip_inst|altera_pll_i|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 161.924
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Setup 'u_pll_inst|pll_ip_inst|altera_pll_i|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : -5.405
+TNS   : -283.297
+
+Type  : Fast 1100mV 85C Model Setup 'dds:dds_dut|negedge_daclrc'
+Slack : -4.742
+TNS   : -3053.962
+
+Type  : Fast 1100mV 85C Model Setup 'clk'
+Slack : -3.030
+TNS   : -26.431
+
+Type  : Fast 1100mV 85C Model Setup 'fsm_i2c_controller:i2c_inst|div_clock'
+Slack : -1.693
+TNS   : -46.853
+
+Type  : Fast 1100mV 85C Model Setup 'fsm_i2c_controller:i2c_inst|state.START'
+Slack : -1.582
+TNS   : -32.352
+
+Type  : Fast 1100mV 85C Model Setup 'fsm_i2c_controller:i2c_inst|cnt_1[0]'
+Slack : -0.917
+TNS   : -0.917
+
+Type  : Fast 1100mV 85C Model Hold 'u_pll_inst|pll_ip_inst|altera_pll_i|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : -0.220
+TNS   : -5.283
+
+Type  : Fast 1100mV 85C Model Hold 'fsm_i2c_controller:i2c_inst|div_clock'
+Slack : 0.135
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'fsm_i2c_controller:i2c_inst|state.START'
+Slack : 0.237
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'fsm_i2c_controller:i2c_inst|cnt_1[0]'
+Slack : 0.252
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'clk'
+Slack : 0.303
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'dds:dds_dut|negedge_daclrc'
+Slack : 2.238
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'dds:dds_dut|negedge_daclrc'
+Slack : -2.174
+TNS   : -2645.126
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'fsm_i2c_controller:i2c_inst|state.START'
+Slack : 0.073
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'fsm_i2c_controller:i2c_inst|o_scl'
+Slack : 0.119
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'fsm_i2c_controller:i2c_inst|div_clock'
+Slack : 0.120
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'fsm_i2c_controller:i2c_inst|cnt_1[0]'
+Slack : 0.142
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'u_pll_inst|pll_ip_inst|altera_pll_i|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 1.233
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'clk'
+Slack : 8.678
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'u_pll_inst|pll_ip_inst|altera_pll_i|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 162.295
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Setup 'dds:dds_dut|negedge_daclrc'
+Slack : -4.524
+TNS   : -2947.651
+
+Type  : Fast 1100mV 0C Model Setup 'u_pll_inst|pll_ip_inst|altera_pll_i|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : -4.344
+TNS   : -237.376
+
+Type  : Fast 1100mV 0C Model Setup 'clk'
+Slack : -2.506
+TNS   : -21.276
+
+Type  : Fast 1100mV 0C Model Setup 'fsm_i2c_controller:i2c_inst|div_clock'
+Slack : -1.427
+TNS   : -40.028
+
+Type  : Fast 1100mV 0C Model Setup 'fsm_i2c_controller:i2c_inst|state.START'
+Slack : -1.336
+TNS   : -27.146
+
+Type  : Fast 1100mV 0C Model Setup 'fsm_i2c_controller:i2c_inst|cnt_1[0]'
+Slack : -0.815
+TNS   : -0.815
+
+Type  : Fast 1100mV 0C Model Hold 'u_pll_inst|pll_ip_inst|altera_pll_i|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : -0.324
+TNS   : -10.443
+
+Type  : Fast 1100mV 0C Model Hold 'fsm_i2c_controller:i2c_inst|div_clock'
+Slack : 0.059
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'fsm_i2c_controller:i2c_inst|cnt_1[0]'
+Slack : 0.185
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'fsm_i2c_controller:i2c_inst|state.START'
+Slack : 0.222
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'clk'
+Slack : 0.228
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'dds:dds_dut|negedge_daclrc'
+Slack : 2.244
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'dds:dds_dut|negedge_daclrc'
+Slack : -2.174
+TNS   : -2631.750
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'fsm_i2c_controller:i2c_inst|state.START'
+Slack : 0.086
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'fsm_i2c_controller:i2c_inst|o_scl'
+Slack : 0.103
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'fsm_i2c_controller:i2c_inst|div_clock'
+Slack : 0.119
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'fsm_i2c_controller:i2c_inst|cnt_1[0]'
+Slack : 0.148
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'u_pll_inst|pll_ip_inst|altera_pll_i|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 1.233
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'clk'
+Slack : 8.642
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'u_pll_inst|pll_ip_inst|altera_pll_i|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 162.300
+TNS   : 0.000
+
+------------------------------------------------------------

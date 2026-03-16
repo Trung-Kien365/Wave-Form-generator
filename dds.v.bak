@@ -1,0 +1,82 @@
+module dds(
+  input wire         clk,
+  input wire         rst_n,
+  input wire         i_noise,
+	input wire  [ 2:0] sw_gain,
+  input wire  [ 2:0] i_select_wave,
+  output wire [23:0] digital_value,
+  input wire  [23:0] freq_turn
+);
+
+  wire [23:0] sine;
+  wire [23:0] square;
+  wire [23:0] triangle;
+  wire [23:0] sawtooth;
+  wire [23:0] ecg;
+
+  reg  [23:0] phase_register;
+  reg  [23:0] original_wave;
+  wire [23:0] noise_wave;
+ 
+  sine_rom_ip sine_rom_dut (
+    .address (phase_register[23:12]), 
+    .clock   (clk),
+    .q       (sine)
+  );
+	
+  sawtooth_rom sawtooth_dut (
+    .address (phase_register[23:12]), 
+    .clock   (clk),
+    .q       (sawtooth)
+  );
+	
+  triangle triangle_dut (
+    .address (phase_register[23:12]), 
+    .clock   (clk),
+    .q       (triangle)
+  );
+	
+  square_rom square_dut (
+    .address (phase_register[23:12]), 
+    .clock   (clk),
+    .q       (square)
+  );
+	
+  ecg_rom ecg_dut (
+    .address (phase_register[23:12]), 
+    .clock   (clk),
+    .q       (ecg)
+  );
+
+  noise_mixer_top noise_dut(
+    .clk(clk),
+    .rst_n(rst_n),
+    .sw_gain(sw_gain),
+    .wave_in(original_wave),
+    .mixed_out(noise_wave)
+  );
+	
+  // Phase accumulator
+  always @(posedge clk or negedge rst_n) begin
+    if(!rst_n) begin
+      phase_register <= 24'b0;
+    end else begin
+      phase_register <= phase_register + freq_turn;
+    end 
+  end
+
+  always @(*) begin
+    case(i_select_wave)
+      3'b000: original_wave = sine;
+      3'b001: original_wave = square;
+      3'b010: original_wave = triangle;
+      3'b011: original_wave = sawtooth;
+      3'b100: original_wave = ecg;
+      default: original_wave = sine;
+    endcase 
+  end
+
+  assign digital_value = (i_noise) ? noise_wave : original_wave; 
+
+
+endmodule

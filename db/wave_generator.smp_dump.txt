@@ -1,0 +1,29 @@
+
+State Machine - |wave_generator|fsm_i2c_controller:i2c_inst|select_state_3
+Name select_state_3.STOP 
+select_state_3.IDLE 0 
+select_state_3.STOP 1 
+
+State Machine - |wave_generator|fsm_i2c_controller:i2c_inst|select_state_2
+Name select_state_2.DATA_2 
+select_state_2.IDLE 0 
+select_state_2.DATA_2 1 
+
+State Machine - |wave_generator|fsm_i2c_controller:i2c_inst|select_state_1
+Name select_state_1.DATA_1 
+select_state_1.IDLE 0 
+select_state_1.DATA_1 1 
+
+State Machine - |wave_generator|fsm_i2c_controller:i2c_inst|state
+Name state.END state.STOP state.ACK_3 state.DATA_2 state.ACK_2 state.DATA_1 state.ACK_1 state.ADDR state.END_START state.START state.IDLE 
+state.IDLE 0 0 0 0 0 0 0 0 0 0 0 
+state.START 0 0 0 0 0 0 0 0 0 1 1 
+state.END_START 0 0 0 0 0 0 0 0 1 0 1 
+state.ADDR 0 0 0 0 0 0 0 1 0 0 1 
+state.ACK_1 0 0 0 0 0 0 1 0 0 0 1 
+state.DATA_1 0 0 0 0 0 1 0 0 0 0 1 
+state.ACK_2 0 0 0 0 1 0 0 0 0 0 1 
+state.DATA_2 0 0 0 1 0 0 0 0 0 0 1 
+state.ACK_3 0 0 1 0 0 0 0 0 0 0 1 
+state.STOP 0 1 0 0 0 0 0 0 0 0 1 
+state.END 1 0 0 0 0 0 0 0 0 0 1 

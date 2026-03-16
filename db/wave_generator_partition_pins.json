@@ -1,0 +1,217 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "digital_value[0]",
+					"strict" : false
+				},
+				{
+					"name" : "digital_value[1]",
+					"strict" : false
+				},
+				{
+					"name" : "digital_value[2]",
+					"strict" : false
+				},
+				{
+					"name" : "digital_value[3]",
+					"strict" : false
+				},
+				{
+					"name" : "digital_value[4]",
+					"strict" : false
+				},
+				{
+					"name" : "digital_value[5]",
+					"strict" : false
+				},
+				{
+					"name" : "digital_value[6]",
+					"strict" : false
+				},
+				{
+					"name" : "digital_value[7]",
+					"strict" : false
+				},
+				{
+					"name" : "digital_value[8]",
+					"strict" : false
+				},
+				{
+					"name" : "digital_value[9]",
+					"strict" : false
+				},
+				{
+					"name" : "digital_value[10]",
+					"strict" : false
+				},
+				{
+					"name" : "digital_value[11]",
+					"strict" : false
+				},
+				{
+					"name" : "digital_value[12]",
+					"strict" : false
+				},
+				{
+					"name" : "digital_value[13]",
+					"strict" : false
+				},
+				{
+					"name" : "digital_value[14]",
+					"strict" : false
+				},
+				{
+					"name" : "digital_value[15]",
+					"strict" : false
+				},
+				{
+					"name" : "digital_value[16]",
+					"strict" : false
+				},
+				{
+					"name" : "digital_value[17]",
+					"strict" : false
+				},
+				{
+					"name" : "digital_value[18]",
+					"strict" : false
+				},
+				{
+					"name" : "digital_value[19]",
+					"strict" : false
+				},
+				{
+					"name" : "digital_value[20]",
+					"strict" : false
+				},
+				{
+					"name" : "digital_value[21]",
+					"strict" : false
+				},
+				{
+					"name" : "digital_value[22]",
+					"strict" : false
+				},
+				{
+					"name" : "digital_value[23]",
+					"strict" : false
+				},
+				{
+					"name" : "o_phase[0]",
+					"strict" : false
+				},
+				{
+					"name" : "o_phase[1]",
+					"strict" : false
+				},
+				{
+					"name" : "o_phase[2]",
+					"strict" : false
+				},
+				{
+					"name" : "o_phase[3]",
+					"strict" : false
+				},
+				{
+					"name" : "o_phase[4]",
+					"strict" : false
+				},
+				{
+					"name" : "o_phase[5]",
+					"strict" : false
+				},
+				{
+					"name" : "o_phase[6]",
+					"strict" : false
+				},
+				{
+					"name" : "o_phase[7]",
+					"strict" : false
+				},
+				{
+					"name" : "o_phase[8]",
+					"strict" : false
+				},
+				{
+					"name" : "o_phase[9]",
+					"strict" : false
+				},
+				{
+					"name" : "o_phase[10]",
+					"strict" : false
+				},
+				{
+					"name" : "o_phase[11]",
+					"strict" : false
+				},
+				{
+					"name" : "daclrc",
+					"strict" : false
+				},
+				{
+					"name" : "o_scl",
+					"strict" : false
+				},
+				{
+					"name" : "dacdat",
+					"strict" : false
+				},
+				{
+					"name" : "o_sda",
+					"strict" : false
+				},
+				{
+					"name" : "i_noise",
+					"strict" : false
+				},
+				{
+					"name" : "i_select_wave[0]",
+					"strict" : false
+				},
+				{
+					"name" : "i_select_wave[1]",
+					"strict" : false
+				},
+				{
+					"name" : "i_select_wave[2]",
+					"strict" : false
+				},
+				{
+					"name" : "clk",
+					"strict" : false
+				},
+				{
+					"name" : "sw_gain[0]",
+					"strict" : false
+				},
+				{
+					"name" : "sw_gain[2]",
+					"strict" : false
+				},
+				{
+					"name" : "sw_gain[1]",
+					"strict" : false
+				},
+				{
+					"name" : "rst_n",
+					"strict" : false
+				},
+				{
+					"name" : "freq_turn[1]",
+					"strict" : false
+				},
+				{
+					"name" : "freq_turn[0]",
+					"strict" : false
+				},
+				{
+					"name" : "enable_i2c",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

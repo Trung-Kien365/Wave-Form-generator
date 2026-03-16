@@ -1,0 +1,429 @@
+m255
+K4
+z2
+!s12c _opt
+Z0 !s99 nomlopt
+!s11f vlog 2025.2 2025.05, May 31 2025
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dD:/Project/RTL_DESIGN/FGPA/wave_generator
+T_opt
+!i145 1
+!i144 0
+!s110 1772894207
+V`8[_X5iTRS^LAal`QQiXH2
+04 17 4 work tb_wave_generator fast 0
+=1-98fa9bf3a27a-69ac37fe-11d-4428
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM10U16 
+!s135 nogc
+o-quiet -auto_acc_if_foreign -work work -L altera_mf_ver -L altera_lnsim_ver -L lpm_ver -L altera_ver -L sgate_ver +acc
+tCvgOpt 0 defaultOptions 1107585188
+n@_opt
+OL;O;2025.2;82
+vdds
+Z2 2dds.v|ecg_rom.v|fsm_i2c_controller.v|i2s_transmitter.v|noise_mixer.v|noise_mixer_top.v|pll_ip.v|pll_ip_0002.v|sawtooth_rom.v|sine_rom_ip.v|square_rom.v|triangle.v|wave_generator.v|tb_ wave_generator.sv
+Z3 DXx6 sv_std 3 std 0 22 @5XbY]_OacJl=`ToSm<M^0
+Z4 !s110 1772894205
+!i10b 1
+!s100 bmoD077e_<F]]k_WCP>nV1
+IPXOoJDOf3fZ_d;UX>1;;f3
+S1
+R1
+w1772874656
+8dds.v
+Fdds.v
+!i122 0
+L0 1 115
+Z5 VDg1SIo80bB@j0V0VzS_@n1
+Z6 OL;L;2025.2;82
+r1
+!s85 0
+31
+Z7 !s108 1772894205.000000
+Z8 !s107 tb_ wave_generator.sv|wave_generator.v|triangle.v|square_rom.v|sine_rom_ip.v|sawtooth_rom.v|pll_ip_0002.v|pll_ip.v|noise_mixer_top.v|noise_mixer.v|i2s_transmitter.v|fsm_i2c_controller.v|ecg_rom.v|dds.v|
+Z9 !s90 -reportprogress|300|-sv|+acc|dds.v|ecg_rom.v|fsm_i2c_controller.v|i2s_transmitter.v|noise_mixer.v|noise_mixer_top.v|pll_ip.v|pll_ip_0002.v|sawtooth_rom.v|sine_rom_ip.v|square_rom.v|triangle.v|wave_generator.v|tb_ wave_generator.sv|
+!i113 0
+Z10 o-sv +acc -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z11 tCvgOpt 0 defaultOptions 1085333592
+vecg_rom
+R2
+R3
+R4
+!i10b 1
+!s100 7N<3Vf;iNc;5f7VG9d?111
+IPCNAna_E9kLOblU7W24?g2
+S1
+R1
+w1772638119
+8ecg_rom.v
+Fecg_rom.v
+!i122 0
+Z12 L0 40 61
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+vfsm_i2c_controller
+R2
+R3
+R4
+!i10b 1
+!s100 NL6_:QLCPVGFcIdIP5AzX2
+Ih4_`l3DiZ7F=VLgF0AOba2
+S1
+R1
+w1771694275
+8fsm_i2c_controller.v
+Ffsm_i2c_controller.v
+!i122 0
+L0 1 328
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+vgain_ctrl
+R2
+R3
+R4
+!i10b 1
+!s100 8?zf2hBzFj?5g99:AZEP23
+INcn?D2zOTg:5FzXIU1hjc2
+S1
+R1
+Z13 w1771936715
+Z14 8noise_mixer.v
+Z15 Fnoise_mixer.v
+!i122 0
+L0 22 19
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+vi2s_transmitter
+R2
+R3
+R4
+!i10b 1
+!s100 kdBzoYcEKD6[19fE]4mU`2
+IYzUScIWgXFFGn?:QfD3I^2
+S1
+R1
+w1772684489
+8i2s_transmitter.v
+Fi2s_transmitter.v
+!i122 0
+L0 1 65
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+vlfsr
+R2
+R3
+R4
+!i10b 1
+!s100 9gH[4k[HNn6lZX^i28F7Z2
+IGZSgE2m:Y;oSzkL68J`:d3
+S1
+R1
+R13
+R14
+R15
+!i122 0
+L0 1 20
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+vnoise_mixer_top
+R2
+R3
+R4
+!i10b 1
+!s100 WWA>>SZ_Q>[bF46k`NTk32
+IaBS>:KXj:hF8Gk?d7OUhL3
+S1
+R1
+w1772069666
+8noise_mixer_top.v
+Fnoise_mixer_top.v
+!i122 0
+L0 1 30
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+vpll_ip
+R2
+R3
+R4
+!i10b 1
+!s100 @W?FhH<hhg6P4jk>dj4a:3
+Id7AgeRMz?XbDo]@1HhC8e3
+S1
+R1
+w1772516636
+8pll_ip.v
+Fpll_ip.v
+!i122 0
+L0 8 17
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+vpll_ip_0002
+R2
+R3
+R4
+!i10b 1
+!s100 INa>bR;dz4APbM9HYbfeP1
+IC:HOd029TDeFoBjkNZ9Z:0
+S1
+R1
+w1772516617
+8pll_ip_0002.v
+Fpll_ip_0002.v
+!i122 0
+L0 2 88
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+vsat_mixer
+R2
+R3
+R4
+!i10b 1
+!s100 >BIhQM^6E`jKjS6Bfnj`=3
+IMSaL`2H46_9j61?JQ@9g90
+S1
+R1
+R13
+R14
+R15
+!i122 0
+L0 42 13
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+vsawtooth_rom
+R2
+R3
+R4
+!i10b 1
+!s100 30SU1]Y`1N1YRDU8?3IYQ0
+I:gUiSE<Q;WN4hiG2ZFPNC2
+S1
+R1
+w1772637609
+8sawtooth_rom.v
+Fsawtooth_rom.v
+!i122 0
+R12
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+vsine_rom_ip
+R2
+R3
+R4
+!i10b 1
+!s100 d8^Lzi<NiN]7k<lAl`BHl1
+Ihg91a0Y?[;3KhW8OESg073
+S1
+R1
+w1772637186
+8sine_rom_ip.v
+Fsine_rom_ip.v
+!i122 0
+R12
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+vsquare_rom
+R2
+R3
+R4
+!i10b 1
+!s100 3gLzB9^>gDPkDU8=C:]Ng1
+I2Ob<MWQ=<e[2^1E]]S>5z0
+S1
+R1
+w1772637572
+8square_rom.v
+Fsquare_rom.v
+!i122 0
+R12
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+vtb_wave_generator
+R2
+R3
+R4
+!i10b 1
+!s100 GeeiE_TL>l0R3^mLF4[YP3
+IT<27Oi`ONdW_2_ECQYaX[2
+S1
+R1
+w1772878531
+8tb_ wave_generator.sv
+Ftb_ wave_generator.sv
+!i122 0
+L0 3 95
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+vtriangle
+R2
+R3
+R4
+!i10b 1
+!s100 U@e;0>_D89QW0Dcb<=K5@0
+IdgB0=2>WB7TJ>7nAa<C<o0
+S1
+R1
+w1772637630
+8triangle.v
+Ftriangle.v
+!i122 0
+R12
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+vwave_generator
+R2
+R3
+R4
+!i10b 1
+!s100 97>aab5ROWH54UlTWm9fg2
+I94GJLOeZYZ;jabaMF4L;l0
+S1
+R1
+w1772527485
+8wave_generator.v
+Fwave_generator.v
+!i122 0
+L0 1 64
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11

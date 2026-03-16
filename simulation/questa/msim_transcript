@@ -1,0 +1,302 @@
+# Reading pref.tcl
+# //  Questa Altera Starter FPGA Edition-64
+# //  Version 2025.2 win64 May 31 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# do wave_generator_run_msim_rtl_verilog.do
+# if ![file isdirectory wave_generator_iputf_libs] {
+# 	file mkdir wave_generator_iputf_libs
+# }
+# 
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Questa Altera Starter FPGA Edition-64 vmap 2025.2 Lib Mapping Utility 2025.05 May 31 2025
+# vmap work rtl_work 
+# ** Note: (vmap-220) 'C:/altera_standard/25.1std/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# Copying C:/altera_standard/25.1std/questa_fse/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+###### Libraries for IPUTF cores 
+###### End libraries for IPUTF cores 
+###### MIF file copy and HDL compilation commands for IPUTF cores 
+# 
+# 
+# vlog "D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo"
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 16:51:14 on Mar 07,2026
+# vlog -reportprogress 300 D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module pll_ip
+# 
+# Top level modules:
+# 	pll_ip
+# End time: 16:51:14 on Mar 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog  -work work +incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator {D:/Project/RTL_DESIGN/FGPA/wave_generator/triangle.v}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 16:51:15 on Mar 07,2026
+# vlog -reportprogress 300 -work work "+incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator" D:/Project/RTL_DESIGN/FGPA/wave_generator/triangle.v 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module triangle
+# 
+# Top level modules:
+# 	triangle
+# End time: 16:51:15 on Mar 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog  -work work +incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator {D:/Project/RTL_DESIGN/FGPA/wave_generator/square_rom.v}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 16:51:15 on Mar 07,2026
+# vlog -reportprogress 300 -work work "+incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator" D:/Project/RTL_DESIGN/FGPA/wave_generator/square_rom.v 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module square_rom
+# 
+# Top level modules:
+# 	square_rom
+# End time: 16:51:15 on Mar 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog  -work work +incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator {D:/Project/RTL_DESIGN/FGPA/wave_generator/sawtooth_rom.v}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 16:51:15 on Mar 07,2026
+# vlog -reportprogress 300 -work work "+incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator" D:/Project/RTL_DESIGN/FGPA/wave_generator/sawtooth_rom.v 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module sawtooth_rom
+# 
+# Top level modules:
+# 	sawtooth_rom
+# End time: 16:51:15 on Mar 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog  -work work +incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator {D:/Project/RTL_DESIGN/FGPA/wave_generator/ecg_rom.v}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 16:51:15 on Mar 07,2026
+# vlog -reportprogress 300 -work work "+incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator" D:/Project/RTL_DESIGN/FGPA/wave_generator/ecg_rom.v 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module ecg_rom
+# 
+# Top level modules:
+# 	ecg_rom
+# End time: 16:51:15 on Mar 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog  -work work +incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator {D:/Project/RTL_DESIGN/FGPA/wave_generator/wave_generator.v}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 16:51:16 on Mar 07,2026
+# vlog -reportprogress 300 -work work "+incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator" D:/Project/RTL_DESIGN/FGPA/wave_generator/wave_generator.v 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module wave_generator
+# 
+# Top level modules:
+# 	wave_generator
+# End time: 16:51:16 on Mar 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog  -work work +incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator {D:/Project/RTL_DESIGN/FGPA/wave_generator/sine_rom_ip.v}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 16:51:16 on Mar 07,2026
+# vlog -reportprogress 300 -work work "+incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator" D:/Project/RTL_DESIGN/FGPA/wave_generator/sine_rom_ip.v 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module sine_rom_ip
+# 
+# Top level modules:
+# 	sine_rom_ip
+# End time: 16:51:16 on Mar 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog  -work work +incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator {D:/Project/RTL_DESIGN/FGPA/wave_generator/noise_mixer_top.v}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 16:51:16 on Mar 07,2026
+# vlog -reportprogress 300 -work work "+incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator" D:/Project/RTL_DESIGN/FGPA/wave_generator/noise_mixer_top.v 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module noise_mixer_top
+# 
+# Top level modules:
+# 	noise_mixer_top
+# End time: 16:51:16 on Mar 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog  -work work +incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator {D:/Project/RTL_DESIGN/FGPA/wave_generator/noise_mixer.v}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 16:51:17 on Mar 07,2026
+# vlog -reportprogress 300 -work work "+incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator" D:/Project/RTL_DESIGN/FGPA/wave_generator/noise_mixer.v 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module lfsr
+# -- Compiling module gain_ctrl
+# -- Compiling module sat_mixer
+# 
+# Top level modules:
+# 	lfsr
+# 	gain_ctrl
+# 	sat_mixer
+# End time: 16:51:17 on Mar 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog  -work work +incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator {D:/Project/RTL_DESIGN/FGPA/wave_generator/dds.v}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 16:51:17 on Mar 07,2026
+# vlog -reportprogress 300 -work work "+incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator" D:/Project/RTL_DESIGN/FGPA/wave_generator/dds.v 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module dds
+# 
+# Top level modules:
+# 	dds
+# End time: 16:51:17 on Mar 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog  -work work +incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator {D:/Project/RTL_DESIGN/FGPA/wave_generator/i2s_transmitter.v}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 16:51:17 on Mar 07,2026
+# vlog -reportprogress 300 -work work "+incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator" D:/Project/RTL_DESIGN/FGPA/wave_generator/i2s_transmitter.v 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module i2s_transmitter
+# 
+# Top level modules:
+# 	i2s_transmitter
+# End time: 16:51:17 on Mar 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog  -work work +incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator {D:/Project/RTL_DESIGN/FGPA/wave_generator/fsm_i2c_controller.v}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 16:51:17 on Mar 07,2026
+# vlog -reportprogress 300 -work work "+incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator" D:/Project/RTL_DESIGN/FGPA/wave_generator/fsm_i2c_controller.v 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module fsm_i2c_controller
+# 
+# Top level modules:
+# 	fsm_i2c_controller
+# End time: 16:51:18 on Mar 07,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# 
+# vlog -sv -work work +incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator {D:/Project/RTL_DESIGN/FGPA/wave_generator/tb_ wave_generator.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 16:51:18 on Mar 07,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+D:/Project/RTL_DESIGN/FGPA/wave_generator" D:/Project/RTL_DESIGN/FGPA/wave_generator/tb_ wave_generator.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module tb_wave_generator
+# 
+# Top level modules:
+# 	tb_wave_generator
+# End time: 16:51:18 on Mar 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs="+acc"  tb_wave_generator
+# ** Note: (vsim-220) 'modelsim.ini' is used as the ini file.
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs=""+acc"" tb_wave_generator 
+# Start time: 16:51:18 on Mar 07,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vopt-220) 'modelsim.ini' is used as the ini file.
+# ** Warning: D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo(48): (vopt-2685) [TFMPC] - Too few port connections for 'pll_ip_altera_pll_altera_pll_i_1098'.  Expected 26, found 5.
+# ** Warning: D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo(48): (vopt-2718) [TFMPC] - Missing connection for port 'zdbfbclk'.
+# ** Warning: D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo(48): (vopt-2718) [TFMPC] - Missing connection for port 'cascade_out'.
+# ** Warning: D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo(48): (vopt-2718) [TFMPC] - Missing connection for port 'extclk_out'.
+# ** Warning: D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo(48): (vopt-2718) [TFMPC] - Missing connection for port 'loaden'.
+# ** Warning: D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo(48): (vopt-2718) [TFMPC] - Missing connection for port 'lvds_clk'.
+# ** Warning: D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo(48): (vopt-2718) [TFMPC] - Missing connection for port 'phout'.
+# ** Warning: D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo(48): (vopt-2718) [TFMPC] - Missing connection for port 'clkbad'.
+# ** Warning: D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo(48): (vopt-2718) [TFMPC] - Missing connection for port 'activeclk'.
+# ** Warning: D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo(48): (vopt-2718) [TFMPC] - Missing connection for port 'reconfig_from_pll'.
+# ** Warning: D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo(48): (vopt-2718) [TFMPC] - Missing connection for port 'phase_done'.
+# ** Warning: D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo(48): (vopt-2718) [TFMPC] - Missing connection for port 'fboutclk'.
+# ** Warning: D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo(48): (vopt-2718) [TFMPC] - Missing connection for port 'cclk'.
+# ** Warning: D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo(48): (vopt-2718) [TFMPC] - Missing connection for port 'adjpllin'.
+# ** Warning: D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo(48): (vopt-2718) [TFMPC] - Missing connection for port 'extswitch'.
+# ** Warning: D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo(48): (vopt-2718) [TFMPC] - Missing connection for port 'reconfig_to_pll'.
+# ** Warning: D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo(48): (vopt-2718) [TFMPC] - Missing connection for port 'cntsel'.
+# ** Warning: D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo(48): (vopt-2718) [TFMPC] - Missing connection for port 'scanclk'.
+# ** Warning: D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo(48): (vopt-2718) [TFMPC] - Missing connection for port 'num_phase_shifts'.
+# ** Warning: D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo(48): (vopt-2718) [TFMPC] - Missing connection for port 'updn'.
+# ** Warning: D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo(48): (vopt-2718) [TFMPC] - Missing connection for port 'phase_en'.
+# ** Warning: D:/Project/RTL_DESIGN/FGPA/wave_generator/pll_ip_sim/pll_ip.vo(48): (vopt-2718) [TFMPC] - Missing connection for port 'refclk1'.
+# ** Note: (vopt-143) Recognized 1 FSM in module "dps_extra_kick(fast)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=23.
+# Loading sv_std.std
+# Loading work.tb_wave_generator(fast)
+# Loading work.wave_generator(fast)
+# Loading work.pll_ip(fast)
+# Loading altera_lnsim_ver.altera_lnsim_functions(fast)
+# Loading altera_lnsim_ver.altera_pll(fast)
+# Loading altera_lnsim_ver.dps_extra_kick(fast)
+# Loading altera_lnsim_ver.dprio_init(fast)
+# Loading altera_lnsim_ver.altera_generic_pll_functions(fast)
+# Loading altera_lnsim_ver.generic_pll(fast)
+# Loading work.fsm_i2c_controller(fast)
+# Loading work.i2s_transmitter(fast)
+# Loading work.dds(fast)
+# Loading work.sine_rom_ip(fast)
+# Loading altera_mf_ver.altsyncram(fast)
+# Loading altera_mf_ver.altsyncram_body(fast)
+# Loading altera_mf_ver.ALTERA_DEVICE_FAMILIES(fast)
+# Loading altera_mf_ver.ALTERA_MF_MEMORY_INITIALIZATION(fast)
+# Loading work.sawtooth_rom(fast)
+# Loading altera_mf_ver.altsyncram(fast__1)
+# Loading altera_mf_ver.altsyncram_body(fast__1)
+# Loading work.triangle(fast)
+# Loading altera_mf_ver.altsyncram(fast__2)
+# Loading altera_mf_ver.altsyncram_body(fast__2)
+# Loading work.square_rom(fast)
+# Loading altera_mf_ver.altsyncram(fast__3)
+# Loading altera_mf_ver.altsyncram_body(fast__3)
+# Loading work.ecg_rom(fast)
+# Loading altera_mf_ver.altsyncram(fast__4)
+# Loading altera_mf_ver.altsyncram_body(fast__4)
+# Loading work.noise_mixer_top(fast)
+# Loading work.lfsr(fast)
+# Loading work.gain_ctrl(fast)
+# Loading work.sat_mixer(fast)
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run -all
+# Info: =================================================
+# Info:           Generic PLL Summary
+# Info: =================================================
+# Time scale of (tb_wave_generator.uut.u_pll_inst.pll_ip_altera_pll_altera_pll_i_1098.new_model.gpll.no_need_to_gen) is  1ps /  1ps
+# Info: hierarchical_name = tb_wave_generator.uut.u_pll_inst.pll_ip_altera_pll_altera_pll_i_1098.new_model.gpll.no_need_to_gen
+# Info: reference_clock_frequency = 50.0 MHz
+# Info: output_clock_frequency = 12.288 MHZ
+# Info: phase_shift = 0 ps
+# Info: duty_cycle = 50
+# Info: sim_additional_refclk_cycles_to_lock = 0
+# Info: output_clock_high_period = 40690.104167
+# Info: output_clock_low_period = 40690.104167
+# ** Warning: (vsim-3534) [FOFIR] - Failed to open file "../sawtooth_signed.mif" for reading.
+# No such file or directory. (errno = ENOENT)    : C:/altera_standard/25.1std/questa_fse/win64/../intel/verilog/src/altera_mf.v(264)
+#    Time: 0 ps  Iteration: 0  Instance: /tb_wave_generator/uut/dds_dut/sawtooth_dut/altsyncram_component/m_default/altsyncram_inst
+# ERROR: cannot read ../sawtooth_signed.mif.
+# ** Warning: (vsim-7) Failed to open readmem file "../sawtooth_signed.ver" in read mode.
+# No such file or directory. (errno = ENOENT)    : C:/altera_standard/25.1std/questa_fse/win64/../intel/verilog/src/altera_mf.v(48978)
+#    Time: 0 ps  Iteration: 0  Instance: /tb_wave_generator/uut/dds_dut/sawtooth_dut/altsyncram_component/m_default/altsyncram_inst
+# ** Warning: (vsim-3534) [FOFIR] - Failed to open file "../triangle_signed.mif" for reading.
+# No such file or directory. (errno = ENOENT)    : C:/altera_standard/25.1std/questa_fse/win64/../intel/verilog/src/altera_mf.v(264)
+#    Time: 0 ps  Iteration: 0  Instance: /tb_wave_generator/uut/dds_dut/triangle_dut/altsyncram_component/m_default/altsyncram_inst
+# ERROR: cannot read ../triangle_signed.mif.
+# ** Warning: (vsim-7) Failed to open readmem file "../triangle_signed.ver" in read mode.
+# No such file or directory. (errno = ENOENT)    : C:/altera_standard/25.1std/questa_fse/win64/../intel/verilog/src/altera_mf.v(48978)
+#    Time: 0 ps  Iteration: 0  Instance: /tb_wave_generator/uut/dds_dut/triangle_dut/altsyncram_component/m_default/altsyncram_inst
+# ** Warning: (vsim-3534) [FOFIR] - Failed to open file "../square_signed.mif" for reading.
+# No such file or directory. (errno = ENOENT)    : C:/altera_standard/25.1std/questa_fse/win64/../intel/verilog/src/altera_mf.v(264)
+#    Time: 0 ps  Iteration: 0  Instance: /tb_wave_generator/uut/dds_dut/square_dut/altsyncram_component/m_default/altsyncram_inst
+# ERROR: cannot read ../square_signed.mif.
+# ** Warning: (vsim-7) Failed to open readmem file "../square_signed.ver" in read mode.
+# No such file or directory. (errno = ENOENT)    : C:/altera_standard/25.1std/questa_fse/win64/../intel/verilog/src/altera_mf.v(48978)
+#    Time: 0 ps  Iteration: 0  Instance: /tb_wave_generator/uut/dds_dut/square_dut/altsyncram_component/m_default/altsyncram_inst
+# ** Warning: (vsim-3534) [FOFIR] - Failed to open file "../ecg_signed_lut.mif" for reading.
+# No such file or directory. (errno = ENOENT)    : C:/altera_standard/25.1std/questa_fse/win64/../intel/verilog/src/altera_mf.v(264)
+#    Time: 0 ps  Iteration: 0  Instance: /tb_wave_generator/uut/dds_dut/ecg_dut/altsyncram_component/m_default/altsyncram_inst
+# ERROR: cannot read ../ecg_signed_lut.mif.
+# ** Warning: (vsim-7) Failed to open readmem file "../ecg_signed_lut.ver" in read mode.
+# No such file or directory. (errno = ENOENT)    : C:/altera_standard/25.1std/questa_fse/win64/../intel/verilog/src/altera_mf.v(48978)
+#    Time: 0 ps  Iteration: 0  Instance: /tb_wave_generator/uut/dds_dut/ecg_dut/altsyncram_component/m_default/altsyncram_inst
+# Break key hit
+# Simulation stop requested.
+# End time: 16:52:45 on Mar 07,2026, Elapsed time: 0:01:27
+# Errors: 0, Warnings: 31
